@@ -57,6 +57,17 @@ fun WelcomeScreenUI(userName: String, navController: NavHostController) {
                 fontWeight = FontWeight.SemiBold
             )
         }
+        // I Add space between the two buttons
+        Spacer(modifier = Modifier.height(16.dp))
+
+        // Then, Add the new Button: Uses popBackStack()
+        Button(
+            onClick = {
+                navController.popBackStack()
+            }
+        ) {
+            Text("Back to Login")
+        }
     }
 
 }
